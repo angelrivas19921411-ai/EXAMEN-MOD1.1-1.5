@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background: #c40c0c;
+background: linear-gradient(90deg,rgba(196, 12, 12, 1) 0%, rgba(84, 17, 29, 1) 41%, rgba(0, 0, 0, 1) 100%);
+}
+.grid-products{
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 1.5rem;
+    padding: 60px 30px 30px 30px ;
+}
+
+.card{
+    background: #e0bbbb;
+    height: 80vh;
+    width: 100%;
+    border-right: 2px solid rgb(1, 53, 10);
+    padding: 30px;
+}
+.texto{
+    text-align: center;
+    height: 10vh;
+}
+
+.imagen{
+    width: 100%;
+    background-image: url(../imagen/fondo2.jpg);
+    background-size: 100% 100%;
+    border-right: 2px solid #033d06;
+}
+.card-text-title{
+    text-align: center;
+    font-family: 'Space+Grotesk' sans-serif;
+    font-weight: 900;
+    color: rgb(0, 0, 0);
+    height: 10vh;
+    margin-top: 20px;
+}
+.select{
+    color: rgb(0, 0, 0);
+}
+
+.from-group{
+    height: 10vh;
+    width: 100%;
+    background-color: rgb(7, 2, 2);
+    position: fixed;
+    z-index: 2;
+    padding: 20px;
+}
+.precio{
+    margin-top: 70px;
+    color: #000000;
+    grid: 1;
+}
+.btn{
+    margin: 10px 0 0 30px;
+    background: rgb(255, 154, 2);
+    border: none;
+    width: 150px;
+    height: 25px;
+    color: #fff;
+}
+.btn:hover{
+    background: rgb(134, 99, 2);
+    cursor: pointer;
+
+}
+
+.listaRecetas{
+    padding: 20px 30px;
+}
+
+.receta-completa{
+    background: #e0bbbb;
+    width: 70%;
+    margin: 20px auto;
+    padding: 30px;
+    border-right: 2px solid rgb(1, 53, 10);
+}
+
+.receta-completa img{
+    width: 100%;
+    max-height: 400px;
+    object-fit: cover;
+    border-right: 2px solid #033d06;
+    margin: 15px 0;
+}
+
+.receta-completa ul,
+.receta-completa ol{
+    margin-left: 25px;
+    margin-top: 10px;
+}
+
+.receta-completa li{
+    margin-bottom: 8px;
+}
